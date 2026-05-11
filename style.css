@@ -1,0 +1,61 @@
+body{
+    background:#111;
+    color:white;
+    font-family:Arial;
+}
+
+/* Hero Section */
+.hero{
+    background:url('band.jpg') center/cover;
+    height:400px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.hero h1{
+    font-size:50px;
+    text-shadow:0 0 10px black;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+/* Cards */
+.card{
+    transition:0.4s;
+    border:none;
+    overflow:hidden;
+}
+
+.card:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 15px #ff4081;
+}
+
+.card img{
+    height:250px;
+    object-fit:cover;
+}
+
+/* Audio */
+audio{
+    border-radius:10px;
+}
+
+/* Buttons */
+button{
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+/* Footer */
+footer{
+    margin-top:40px;
+}
